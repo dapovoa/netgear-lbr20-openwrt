@@ -8,6 +8,8 @@
 
 The Orbi 4G LTE router on mainline OpenWrt, and the things that bite.
 
+Write-up: [English](https://vmef.pt/en/notas/openwrt-orbi-4g/) | [Português](https://vmef.pt/notas/openwrt-orbi-4g/)
+
 ## Overview
 
 Flashing the Orbi 4G LTE router to mainline OpenWrt. Measured on hardware.
